@@ -28,3 +28,11 @@ set interface ethernet eth2 address 10.0.6.3/24
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
+
+WEB01 Configuration
+NMTUI
+
+IP Address: 10.0.5.100
+Default Gateway: 10.0.5.1
+DNS: 10.0.5.1
+
