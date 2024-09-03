@@ -60,3 +60,12 @@ NMTUI
 - **IP Address:** 10.0.5.100
 - **Default Gateway:** 10.0.5.3
 - **DNS:** 10.0.5.3
+
+
+**HTTP and SSH**
+
+```
+sudo firewall-cmd --permanent --zone=public --add-port=80/tcp
+sudo firewall-cmd --permanent --zone=public --add-port=22/tcp
+sudo firewall-cmd --reload
+```
