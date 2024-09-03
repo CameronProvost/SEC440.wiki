@@ -2,12 +2,16 @@
 
 ## **VYOS Configure**
 
+```VYOS
 set system host-name <HOSTNAME>
-
+```
 
 ### **Setting Interfaces:**
-
-set interfaces ethernet eth0 description WAN set interfaces ethernet eth1 description LAN set interfaces ethernet eth2 description OPT
+```VYOS
+set interfaces ethernet eth0 description WAN 
+set interfaces ethernet eth1 description LAN 
+set interfaces ethernet eth2 description OPT
+```
 
 
 ### **Setting Addresses:**
