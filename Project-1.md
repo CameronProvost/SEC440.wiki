@@ -50,6 +50,13 @@ set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding listen-address 10.0.5.1
 set service dns forwarding system
 ```
+## **NAT Setup**
+```VYOS
+set nat source rule 10 description 'NAT FROM LAN to WAN'
+set nat source rule 10 outband-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+```
 
 ## **WEB01 Configuration**
 
