@@ -14,7 +14,11 @@ set interfaces ethernet eth0 description WAN set interfaces ethernet eth1 descri
 
 #### **VYOS 1**
 
-set interface ethernet eth0 address 10.0.17.14/24 set interface ethernet eth1 address 10.0.5.2/24 set interface ethernet eth2 address 10.0.6.2/24
+```vyos
+set interface ethernet eth0 address 10.0.17.14/24
+set interface ethernet eth1 address 10.0.5.2/24
+set interface ethernet eth2 address 10.0.6.2/24
+
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 set system name-server 10.0.17.2
 
