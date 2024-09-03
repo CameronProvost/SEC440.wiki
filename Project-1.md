@@ -44,6 +44,14 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 ```
 
+## **DNS Setup
+
+```VYOS
+set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding system
+```
+
 ## **WEB01 Configuration**
 
 NMTUI
