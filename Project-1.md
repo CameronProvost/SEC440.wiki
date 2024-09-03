@@ -82,3 +82,18 @@ sudo passwd
 sudo adduser cameron
 sudo usermod -aG sudo cameron
 ```
+
+**Networking**
+
+**XUBUNTU-WAN**
+
+- **IP Address:** 10.0.17.44
+- **Default Gateway:** 10.0.17.2
+- **DNS:** 10.0.17.2
+
+**XUBUNTU-LAN**
+
+- **IP Address:** 10.0.5.6
+- **Default Gateway:** 10.0.5.21
+- **DNS:** 10.0.5.1
+
