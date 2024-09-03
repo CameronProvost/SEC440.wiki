@@ -14,7 +14,7 @@ set interfaces ethernet eth0 description WAN set interfaces ethernet eth1 descri
 
 #### **VYOS 1**
 
-```vyos
+```CLI
 set interface ethernet eth0 address 10.0.17.14/24
 set interface ethernet eth1 address 10.0.5.2/24
 set interface ethernet eth2 address 10.0.6.2/24
