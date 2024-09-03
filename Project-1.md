@@ -3,7 +3,7 @@
 ## **VYOS Configure**
 
 ```VYOS
-set system host-name <HOSTNAME>
+set system host-name VYOS1
 ```
 
 ### **Setting Interfaces:**
