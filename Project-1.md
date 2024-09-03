@@ -61,7 +61,6 @@ set nat source rule 10 translation address masquerade
 
 **HTTP to WEB01 on the LAN**
 
-**SSH to WEB01 on the LAN**
 ## **WEB01 Configuration**
 
 NMTUI
