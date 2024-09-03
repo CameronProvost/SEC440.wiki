@@ -69,3 +69,16 @@ sudo firewall-cmd --permanent --zone=public --add-port=80/tcp
 sudo firewall-cmd --permanent --zone=public --add-port=22/tcp
 sudo firewall-cmd --reload
 ```
+
+## **XUBUNTU-WAN & XUBUNTU-LAN**
+
+**Hostname & Sudo User**
+
+```
+sudo hostnamectl set-hostname xubuntuwan-cameron
+```
+```
+sudo passwd
+sudo adduser cameron
+sudo usermod -aG sudo cameron
+```
