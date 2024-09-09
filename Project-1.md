@@ -104,7 +104,7 @@ Set high-availability vrrp group optgroup1 priority 100
 
 ## **Port Forwarding Setup**
 
-**HTTP to WEB01 on the LAN**
+**HTTP to WEB01**
 ```
 set nat destination rule 20 destination address 10.0.17.104
 set nat destination rule 20 destination port 80
@@ -115,6 +115,16 @@ set nat destination rule 20 translation port 80
 set nat destination rule 20 description HTTPtoWEB01
 ```
 
+## **SSH to WEB01**
+```
+set nat destination rule 30 destination address 10.0.17.104
+set nat destination rule 30 destination port 22
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.5.100
+set nat destination rule 30 translation port 22
+set nat destination rule 30 description SSHtoWEB01
+```
 ## **WEB01 Configuration**
 
 NMTUI
