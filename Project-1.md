@@ -145,6 +145,7 @@ NMTUI
 - **Default Gateway:** 10.0.5.1
 - **DNS:** 10.0.5.1
 
+<img width="676" alt="Screenshot 2024-09-09 at 5 24 21 PM" src="https://github.com/user-attachments/assets/d8906515-302a-472b-a156-c9d34c725f37">
 
 **HTTP and SSH**
 
