@@ -57,6 +57,9 @@ set nat source rule 10 outband-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
 ```
+## **VRRP Setup**
+
+
 ## **Port Forwarding Setup**
 
 **HTTP to WEB01 on the LAN**
