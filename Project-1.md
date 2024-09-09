@@ -47,7 +47,11 @@ set system name-server 10.0.17.2
 
 ```VYOS
 set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding allow-from 10.0.17.0/24
 set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding listen-address 10.0.5.2
+set service dns forwarding listen-address 10.0.5.3
+set service dns forwarding listen-address 10.0.17.104
 set service dns forwarding system
 ```
 ## **NAT Setup**
@@ -62,8 +66,9 @@ set nat source rule 10 translation address masquerade
 WAN 
 ```VYOS
 set high-availability vrrp group wangroup4 vrid 154
-set high-availability vrrp group wangroup4 interface eth0interface 
+set high-availability vrrp group wangroup4 interface eth0
 set high-availability vrrp group wangroup4 address 10.0.17.104/24
+set high-availability vrrp group wangroup4 preempt-delay 10
 ```
 VYOS1
 ```VYOS
@@ -75,23 +80,32 @@ Set high-availability vrrp group wangroup4 priority 100
 ```
 LAN
 ```VYOS
-set high-availability vrrp group langroup1 vrid 10
-set high-availability vrrp group langroup1 interface eth1
-set high-availability vrrp group langroup1 address 10.0.5.1/24
+set high-availability vrrp group lan vrid 10
+set high-availability vrrp group lan interface eth1
+set high-availability vrrp group lan address 10.0.5.1/24
+set high-availability vrrp group lan no-preempt
+set high-availability vrrp group lan preempt-delay 10
+
 ```
 VYOS1
 ```VYOS 
-set high-availability vrrp group langroup1 priority 200
+set high-availability vrrp group lan priority 200
+set high-availability vrrp group lan peer-address 10.0.5.3
+set high-availability vrrp group lan hello-source-address 10.0.5.2
 ```
 VYOS2 
 ```VYOS
-Set high-availability vrrp group langroup1 priority 100
+Set high-availability vrrp group lan priority 100
+set high-availability vrrp group lan peer-address 10.0.5.2
+set high-availability vrrp group lan hello-source-address 10.0.5.3
+
 ```
 OPT
 ```VYOS
-Set high-availability vrrp group optgroup1 vrid 20
-set high-availability vrrp group optgroup1 interface eth2
-set high-availability vrrp group optgroup1 address 10.0.6.1/24 
+Set high-availability vrrp group opt vrid 20
+set high-availability vrrp group opt interface eth2
+set high-availability vrrp group opt address 10.0.6.1/24 
+set high-availability vrrp group opt preempt-delay 10
 ```
 VYOS 1
 ```VYOS
@@ -106,7 +120,6 @@ Set high-availability vrrp group optgroup1 priority 100
 
 **HTTP to WEB01**
 ```
-set nat destination rule 20 destination address 10.0.17.104
 set nat destination rule 20 destination port 80
 set nat destination rule 20 inbound-interface eth0
 set nat destination rule 20 protocol tcp
@@ -116,7 +129,6 @@ set nat destination rule 20 description HTTPtoWEB01
 ```
 **SSH to WEB01**
 ```
-set nat destination rule 30 destination address 10.0.17.104
 set nat destination rule 30 destination port 22
 set nat destination rule 30 inbound-interface eth0
 set nat destination rule 30 protocol tcp
@@ -160,8 +172,8 @@ sudo usermod -aG sudo cameron
 **XUBUNTU-WAN**
 
 - **IP Address:** 10.0.17.44
-- **Default Gateway:** 10.0.17.2
-- **DNS:** 10.0.17.2
+- **Default Gateway:** 10.0.17.104
+- **DNS:** 10.0.17.104
 
 **XUBUNTU-LAN**
 
