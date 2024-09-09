@@ -130,8 +130,8 @@ NMTUI
 
 
 - **IP Address:** 10.0.5.100
-- **Default Gateway:** 10.0.5.3
-- **DNS:** 10.0.5.3
+- **Default Gateway:** 10.0.5.1
+- **DNS:** 10.0.5.1
 
 
 **HTTP and SSH**
