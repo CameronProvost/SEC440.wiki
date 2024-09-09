@@ -105,6 +105,15 @@ Set high-availability vrrp group optgroup1 priority 100
 ## **Port Forwarding Setup**
 
 **HTTP to WEB01 on the LAN**
+```
+set nat destination rule 20 destination address 10.0.17.104
+set nat destination rule 20 destination port 80
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.5.100
+set nat destination rule 20 translation port 80
+set nat destination rule 20 description HTTPtoWEB01
+```
 
 ## **WEB01 Configuration**
 
