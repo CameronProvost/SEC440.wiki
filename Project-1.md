@@ -59,17 +59,17 @@ set nat source rule 10 translation address masquerade
 ```
 ## **VRRP Setup**
 
-WAN
+WAN 
 ```VYOS
 set high-availability vrrp group wangroup4 vrid 154
 set high-availability vrrp group wangroup4 interface eth0interface 
 set high-availability vrrp group wangroup4 address 10.0.17.104/24
 ```
-vyos 1
+VYOS1
 ```VYOS
 Set high-availability vrrp group wangroup4 priority 200
 ```
-Vyos2
+VYOS2
 ```VYOS
 Set high-availability vrrp group wangroup4 priority 100
 ```
