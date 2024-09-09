@@ -59,6 +59,48 @@ set nat source rule 10 translation address masquerade
 ```
 ## **VRRP Setup**
 
+WAN
+```VYOS
+set high-availability vrrp group wangroup4 vrid 154
+set high-availability vrrp group wangroup4 interface eth0interface 
+set high-availability vrrp group wangroup4 address 10.0.17.104/24
+```
+vyos 1
+```VYOS
+Set high-availability vrrp group wangroup4 priority 200
+```
+Vyos2
+```VYOS
+Set high-availability vrrp group wangroup4 priority 100
+```
+LAN
+```VYOS
+set high-availability vrrp group langroup1 vrid 10
+set high-availability vrrp group langroup1 interface eth1
+set high-availability vrrp group langroup1 address 10.0.5.1/24
+```
+VYOS1
+```VYOS 
+set high-availability vrrp group langroup1 priority 200
+```
+VYOS2 
+```VYOS
+Set high-availability vrrp group langroup1 priority 100
+```
+OPT
+```VYOS
+Set high-availability vrrp group optgroup1 vrid 20
+set high-availability vrrp group optgroup1 interface eth2
+set high-availability vrrp group optgroup1 address 10.0.6.1/24 
+```
+VYOS 1
+```VYOS
+Set high-availability vrrp group optgroup1 priority 200
+```
+VYOS2
+```VYOS
+Set high-availability vrrp group optgroup1 priority 100
+```
 
 ## **Port Forwarding Setup**
 
