@@ -180,8 +180,9 @@ sudo usermod -aG sudo cameron
 **XUBUNTU-LAN**
 
 - **IP Address:** 10.0.5.6
-- **Default Gateway:** 10.0.5.21
+- **Default Gateway:** 10.0.5.1
 - **DNS:** 10.0.5.1
+<img width="599" alt="Screenshot 2024-09-09 at 5 26 42 PM" src="https://github.com/user-attachments/assets/339366ea-5a2b-4705-98dd-c302ffa45a28">
 
 ## **VYOS CONFIG**
 
