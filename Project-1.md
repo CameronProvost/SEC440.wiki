@@ -175,6 +175,7 @@ sudo usermod -aG sudo cameron
 - **IP Address:** 10.0.17.44
 - **Default Gateway:** 10.0.17.104
 - **DNS:** 10.0.17.104
+<img width="599" alt="Screenshot 2024-09-09 at 5 23 50 PM" src="https://github.com/user-attachments/assets/769d3dbd-26f8-401e-98ff-f82ba0e45662">
 
 **XUBUNTU-LAN**
 
