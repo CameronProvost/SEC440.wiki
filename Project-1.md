@@ -114,8 +114,7 @@ set nat destination rule 20 translation address 10.0.5.100
 set nat destination rule 20 translation port 80
 set nat destination rule 20 description HTTPtoWEB01
 ```
-
-## **SSH to WEB01**
+**SSH to WEB01**
 ```
 set nat destination rule 30 destination address 10.0.17.104
 set nat destination rule 30 destination port 22
