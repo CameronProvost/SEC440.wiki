@@ -109,11 +109,11 @@ set high-availability vrrp group opt preempt-delay 10
 ```
 VYOS 1
 ```VYOS
-Set high-availability vrrp group optgroup1 priority 200
+Set high-availability vrrp group opt priority 200
 ```
 VYOS2
 ```VYOS
-Set high-availability vrrp group optgroup1 priority 100
+Set high-availability vrrp group opt priority 100
 ```
 
 ## **Port Forwarding Setup**
@@ -185,18 +185,23 @@ sudo usermod -aG sudo cameron
 
 **VYOS1**
 ```VYOS
-set high-availability vrrp group langroup1 address 10.0.5.1/24
-set high-availability vrrp group langroup1 interface 'eth1'
-set high-availability vrrp group langroup1 priority '200'
-set high-availability vrrp group langroup1 vrid '10'
-set high-availability vrrp group optgroup1 address 10.0.6.1/24
-set high-availability vrrp group optgroup1 interface 'eth2'
-set high-availability vrrp group optgroup1 priority '200'
-set high-availability vrrp group optgroup1 vrid '20'
+set high-availability vrrp group opt priority 200
+set high-availability vrrp group opt vrid 20
+set high-availability vrrp group opt interface eth2
+set high-availability vrrp group opt address 10.0.6.1/24 
+set high-availability vrrp group opt preempt-delay 10
+set high-availability vrrp group lan priority 200
+set high-availability vrrp group lan peer-address 10.0.5.3
+set high-availability vrrp group lan hello-source-address 10.0.5.2
+set high-availability vrrp group lan vrid 10
+set high-availability vrrp group lan interface eth1
+set high-availability vrrp group lan address 10.0.5.1/24
+set high-availability vrrp group lan no-preempt
+set high-availability vrrp group lan preempt-delay 10set high-availability vrrp group wangroup4 priority 200
+set high-availability vrrp group wangroup4 vrid 154
+set high-availability vrrp group wangroup4 interface eth0
 set high-availability vrrp group wangroup4 address 10.0.17.104/24
-set high-availability vrrp group wangroup4 interface 'eth0'
-set high-availability vrrp group wangroup4 priority '200'
-set high-availability vrrp group wangroup4 vrid '154'
+set high-availability vrrp group wangroup4 preempt-delay 10
 set interfaces ethernet eth0 address '10.0.17.14/24'
 set interfaces ethernet eth0 description 'WAN'
 set interfaces ethernet eth1 address '10.0.5.2/24'
@@ -232,18 +237,24 @@ set system name-server '10.0.17.2'
 
 **VYOS2**
 ```VYOS
-set high-availability vrrp group langroup1 address 10.0.5.1/24
-set high-availability vrrp group langroup1 interface 'eth1'
-set high-availability vrrp group langroup1 priority '100'
-set high-availability vrrp group langroup1 vrid '10'
-set high-availability vrrp group optgroup1 address 10.0.6.1/24
-set high-availability vrrp group optgroup1 interface 'eth2'
-set high-availability vrrp group optgroup1 priority '100'
-set high-availability vrrp group optgroup1 vrid '20'
+set high-availability vrrp group opt priority 100
+set high-availability vrrp group opt vrid 20
+set high-availability vrrp group opt interface eth2
+set high-availability vrrp group opt address 10.0.6.1/24 
+set high-availability vrrp group opt preempt-delay 10
+set high-availability vrrp group lan priority 100
+set high-availability vrrp group lan peer-address 10.0.5.2
+set high-availability vrrp group lan hello-source-address 10.0.5.3
+set high-availability vrrp group lan vrid 10
+set high-availability vrrp group lan interface eth1
+set high-availability vrrp group lan address 10.0.5.1/24
+set high-availability vrrp group lan no-preempt
+set high-availability vrrp group lan preempt-delay 10
+set high-availability vrrp group wangroup4 priority 100
+set high-availability vrrp group wangroup4 vrid 154
+set high-availability vrrp group wangroup4 interface eth0
 set high-availability vrrp group wangroup4 address 10.0.17.104/24
-set high-availability vrrp group wangroup4 interface 'eth0'
-set high-availability vrrp group wangroup4 priority '100'
-set high-availability vrrp group wangroup4 vrid '154'
+set high-availability vrrp group wangroup4 preempt-delay 10
 set interfaces ethernet eth0 address '10.0.17.74/24'
 set interfaces ethernet eth0 description 'WAN'
 set interfaces ethernet eth1 address '10.0.5.3/24'
