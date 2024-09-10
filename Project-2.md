@@ -1,4 +1,5 @@
 ## **Web Redundancy**
+1. Configure NAT and DNS for OPT
 
 ## **Project Plan**
 
