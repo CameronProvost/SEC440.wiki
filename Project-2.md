@@ -64,3 +64,9 @@ Make the following changes
 sudo systemctl enable haproxy
 sudo systemctl start haproxy
 ```
+
+**HA1 & HA2 Keepalived Configuration**
+
+```
+sudo apt install keepalived
+```
