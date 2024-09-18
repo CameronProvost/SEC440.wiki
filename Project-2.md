@@ -41,7 +41,7 @@ sudo nano /etc/netplan/00-installer-config.yaml
 ![h2network](https://github.com/user-attachments/assets/0bea7bb6-8567-42b1-8502-0ca029866ccc)
 
 ```
-sudo netplan try
+sudo netplan apply
 ```
 
 ***HAproxy**
