@@ -88,3 +88,30 @@ Start keepalived
 sudo systemctl enable keepalived
 sudo systemctl start keepalived
 ```
+
+## **WEB02**
+
+**Network Settings**
+
+![web02network](https://github.com/user-attachments/assets/98014f9d-378f-4f80-b355-266236e31fac)
+
+**Hostname & User**
+```
+sudo hostnamectl set-hostname web02-provost
+sudo useradd cameron
+sudo usermod -aG s cameron
+```
+Firewall Rules
+
+```
+sudo firewall-cmd --permanent --zone=public --add-port=80/tcp
+sudo firewall-cmd --permanent --zone-public --add-port=22/tcp
+sudo firewall-cmd --reload
+```
+
+httpd
+
+```
+sudo yum install httpd
+nano /var/www/html/index.html
+```
