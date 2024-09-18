@@ -50,7 +50,7 @@ sudo netplan apply
 sudo apt install haproxy
 ```
 
-**Config File**
+**Config File:**
 Edit the config file 
 ```
 sudo nano /etc/default/haproxy
