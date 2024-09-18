@@ -44,8 +44,22 @@ sudo nano /etc/netplan/00-installer-config.yaml
 sudo netplan apply
 ```
 
-***HAproxy**
+**HAproxy**
 
 ```
 sudo apt install haproxy
+```
+
+**Config File**
+Edit the config file 
+```
+sudo nano /etc/default/haproxy
+```
+Make the following changes
+![proxy1](https://github.com/user-attachments/assets/81aaa4b9-62f7-415d-8d91-007b09fc5715)
+
+**Start HAproxy**
+```
+sudo systemctl enable haproxy
+sudo systemctl start haproxy
 ```
