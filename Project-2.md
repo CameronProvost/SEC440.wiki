@@ -22,6 +22,13 @@ set service dns forwarding listen-address 10.0.6.1
 
 ## **HA1 and HA2 Configuration**
 
+**New User**
+``` 
+sudo hostanmectl set-hostname ha1-provost
+sudo adduser cameron
+sudo usermod -aG sudo cameron
+```
+
 **Networking**
 ```
 sudo nano /etc/netplan/00-installer-config.yaml
