@@ -120,3 +120,15 @@ httpd
 sudo yum install httpd
 nano /var/www/html/index.html
 ```
+
+**VYOS NAT CHANGES**
+
+```
+delete nat destination rule 20
+set nat destination rule 20 description HTTPtoHaVrrp
+set nat destination rule 20 destination port 80
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.6.10
+set nat destination rule 20 translation port 80
+```
