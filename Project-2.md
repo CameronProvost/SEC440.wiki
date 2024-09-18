@@ -2,7 +2,12 @@
 1. Configure NAT and DNS for OPT
 
 ## **Project Plan**
-
+1. VYOS OTP NAT & DNS Setup
+2. HA1 & HA2 Setup
+3. HAproxy Setup
+4. Keepalived Setup
+5. WEB02 Configuration
+6. VYOS Nat Changes
 
 ## **VYOS1 and VYOS2**
 
