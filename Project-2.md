@@ -29,4 +29,4 @@ sudo nano /etc/netplan/00-installer-config.yaml
 **HA1**
 ![ha1network](https://github.com/user-attachments/assets/d772dd52-8537-417d-a13e-a90c7991c230)
 **HA2**
-![hanetwork1](https://github.com/user-attachments/assets/e1a103d1-5a2e-4b2a-b2ab-e11e7913c54e)
+![h2network](https://github.com/user-attachments/assets/0bea7bb6-8567-42b1-8502-0ca029866ccc)
