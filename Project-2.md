@@ -75,8 +75,16 @@ Make the Following Configurations
 
 HA1 
 
-![keepalivedha1](https://github.com/user-attachments/assets/d0fbf7bc-0432-48c1-924b-76f750f1d148)
+![ha1keepalived](https://github.com/user-attachments/assets/4b052e20-4e5c-4a3f-8a2a-6acf488585c2)
 
 
 HA2
 
+![ha2keepalived](https://github.com/user-attachments/assets/a49c3510-481a-4883-a34c-c00ac2415dc6)
+
+Start keepalived
+
+```
+sudo systemctl enable keepalived
+sudo systemctl start keepalived
+```
