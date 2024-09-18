@@ -21,3 +21,11 @@ set service dns forwarding listen-address 10.0.6.1
 ```
 
 ## **HA1 and HA2 Configuration**
+
+**Networking**
+```
+sudo nano /etc/netplan/00-installer-config.yaml
+```
+**HA1**
+![ha1network](https://github.com/user-attachments/assets/d772dd52-8537-417d-a13e-a90c7991c230)
+**HA2**
