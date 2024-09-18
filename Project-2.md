@@ -70,3 +70,13 @@ sudo systemctl start haproxy
 ```
 sudo apt install keepalived
 ```
+
+Make the Following Configurations
+
+HA1 
+
+![keepalivedha1](https://github.com/user-attachments/assets/d0fbf7bc-0432-48c1-924b-76f750f1d148)
+
+
+HA2
+
