@@ -169,4 +169,9 @@ Add the following:
 sudo systemctl restart httpd
 ```
 
+SELLinux
+```
+sudo setsebool -P httpd_can_network_connect_db 1
+```
+
 Complete the rest of wordpress installaion from Xubuntu-Wan's web Browser by navigating to http://10.0.6.10
