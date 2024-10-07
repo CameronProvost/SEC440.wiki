@@ -122,10 +122,51 @@ mysql -u root -p
 ```
 ```
 CREATE DATABASE wordpress_db;
-Create a new MySQL user and grant privileges:
 ```
 ```
-CREATE USER 'wordpress_user'@'%' IDENTIFIED BY 'your_secure_password';
-GRANT ALL PRIVILEGES ON wordpress_db.* TO 'wordpress_user'@'%';
+CREATE USER 'cameron_wp'@'%' IDENTIFIED BY 'your_secure_password';
+GRANT ALL PRIVILEGES ON wordpress_db.* TO 'cameron_wp'@'%';
 FLUSH PRIVILEGES;
 ```
+
+Wordpress Configuration on Web01 and Web02
+
+```
+cd /var/www/html
+sudo cp wp-config-sample.php wp-config.php
+sudo nano wp-config.php
+```
+
+Make the following changes to wp-config.php
+
+```
+define( 'DB_NAME', 'wordpress_db' );
+define( 'DB_USER', 'cameron_wp' );
+define( 'DB_PASSWORD', 'your_secure_password' );
+define( 'DB_HOST', '10.0.6.10' );
+```
+
+Create Virtual Host Configuration
+
+```
+sudo nano /etc/httpd/conf.d/wordpress.conf
+```
+
+Add the following:
+
+```
+<VirtualHost *:80>
+    DocumentRoot /var/www/html
+    ServerName 10.0.6.10
+    <Directory /var/www/html>
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+```
+
+```
+sudo systemctl restart httpd
+```
+
+Complete the rest of wordpress installaion from Xubuntu-Wan's web Browser by navigating to http://10.0.6.10
