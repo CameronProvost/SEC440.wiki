@@ -94,3 +94,38 @@ Show status like ‘wsrep_cluser_size’;
 ```
 sudo mysql_secure_installation
 ```
+
+## **Installing Wordpress**
+
+```
+sudo dnf install httpd php php-mysqlnd php-fpm wget unzip -y
+
+```
+Configure Wordpress
+On Web01 and Web02
+
+```
+cd /var/www/html
+sudo wget https://wordpress.org/latest.zip
+sudo unzip latest.zip
+sudo chown -R apache:apache /var/www/html/wordpress
+sudo chmod -R 755 /var/www/html/wordpress
+sudo mv wordpress/* /var/www/html/
+```
+
+Create Wordpress Database and User
+
+On U1
+
+```
+mysql -u root -p
+```
+```
+CREATE DATABASE wordpress_db;
+Create a new MySQL user and grant privileges:
+```
+```
+CREATE USER 'wordpress_user'@'%' IDENTIFIED BY 'your_secure_password';
+GRANT ALL PRIVILEGES ON wordpress_db.* TO 'wordpress_user'@'%';
+FLUSH PRIVILEGES;
+```
