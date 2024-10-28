@@ -53,4 +53,9 @@ The name of the DLL is rundll32.exe.
 
 Where is this suspicious DLL loaded from (file location)?
 
-The file location fo rthe DLL is \Device/HarddiskVolume1\Windows\System32\rundll32.exe
+The file location for the DLL is \Device/HarddiskVolume1\Windows\System32\rundll32.exe
+
+
+**Reflection**
+
+Through this lab I gained a better understanding of how Windows tracks and records events, and how to look for them using tools like  WPR and WPA. Looking through all the information can be difficult because of the number of events that occur, but learning how to filter through these events is very useful. I feel like I have gained a better understanding of these tools and how they can be used to look for malicious activity. 
