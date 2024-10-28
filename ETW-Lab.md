@@ -18,7 +18,8 @@
 
 6. Deliverable #6: You are required to do the following (PLEASE READ CAREFULLY):
 
-<img width="611" alt="Screenshot 2024-10-28 at 11 33 11 AM" src="https://github.com/user-attachments/assets/02d9dcbb-1162-4c74-9efe-655c70ac5ec6">
+<img width="598" alt="Screenshot 2024-10-28 at 11 42 50 AM" src="https://github.com/user-attachments/assets/241f420c-5c84-4da2-b495-e0d5c939dd68">
+
 
 7. Deliverable #7: provide a screenshot of your query showing that both mytrace1 and mytrace2 are running.
 
