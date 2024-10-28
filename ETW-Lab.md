@@ -23,11 +23,13 @@
 
 7. Deliverable #7: provide a screenshot of your query showing that both mytrace1 and mytrace2 are running.
 
-<img width="611" alt="Screenshot 2024-10-28 at 11 33 11 AM" src="https://github.com/user-attachments/assets/ddfa0f95-eba2-4a0b-876a-93e6540051bd">
+<img width="613" alt="Screenshot 2024-10-28 at 11 43 47 AM" src="https://github.com/user-attachments/assets/b5b54a51-e5f7-4bf2-ae4c-b4e6db80ad49">
+
 
 8. Deliverable #8: provide a screenshot of your query showing that both mytrace1 and mytrace2 are no longer running and have been successfully stopped, similar to the output of 1.4.
 
-<img width="611" alt="Screenshot 2024-10-28 at 11 33 11 AM" src="https://github.com/user-attachments/assets/8a1406f0-59ab-4adc-ab2f-910e8a45b55c">
+<img width="604" alt="Screenshot 2024-10-28 at 11 44 28 AM" src="https://github.com/user-attachments/assets/311151ff-42aa-430a-a4e8-fbb565ab4645">
+
 
 9. Deliverable #9: You are required to find traces of usage in the mytrace1.etl for all of the following:
 
