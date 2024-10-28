@@ -36,7 +36,20 @@
 <img width="615" alt="Screenshot 2024-10-28 at 11 40 06 AM" src="https://github.com/user-attachments/assets/43109715-e308-4f34-b6e6-a77b15da3be2">
 <img width="621" alt="Screenshot 2024-10-28 at 11 40 35 AM" src="https://github.com/user-attachments/assets/b7a2ea88-50a5-43b2-b777-9ed0d4ff3772">
 
-10. Deliverable #10: You are required to find PowerShell CmdLet traces of usage in the mytrace2.etl for all of the following:
+**10. Deliverable #10: You are required to find PowerShell CmdLet traces of usage in the mytrace2.etl for all of the following:**
 
 <img width="628" alt="Screenshot 2024-10-28 at 11 41 09 AM" src="https://github.com/user-attachments/assets/da10ffd3-cb51-49ed-89e2-0f800197b2ae">
 
+**Deliverable #11: Use the methods and techniques that you have learned so far to analyze this file and find the following:**
+
+What was the name of the process that loaded the suspicious DLL?
+
+The process that loaded the suspicious DLL is Process (4656) (4656).
+
+What was the name of the DLL?
+
+The name of the DLL is rundll32.exe.
+
+Where is this suspicious DLL loaded from (file location)?
+
+The file location fo rthe DLL is \Device/HarddiskVolume1\Windows\System32\rundll32.exe
