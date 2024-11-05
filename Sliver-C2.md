@@ -11,6 +11,8 @@ Tcp 31337
 <img width="621" alt="Screenshot 2024-11-04 at 5 30 00 PM" src="https://github.com/user-attachments/assets/da273cac-e9f3-49f0-8ac2-dc7aa03d9771">
 
 * **Deliverable 3.1# - Submit proof that you have connected to the victim system, this could be by running the “ifconfig” command or anything or your choice (e.g. whoami, ls, etc).**
+<img width="645" alt="Screenshot 2024-11-04 at 7 16 08 PM" src="https://github.com/user-attachments/assets/6a8e4cf2-3622-4921-aa17-77d7e2996c16">
+
 
 * **Deliverable 4.1# - Submit proof that you have both tasks performed successfully.**
 
