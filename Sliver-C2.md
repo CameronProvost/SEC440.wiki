@@ -15,9 +15,20 @@ Tcp 31337
 
 
 * **Deliverable 4.1# - Submit proof that you have both tasks performed successfully.**
+<img width="647" alt="Screenshot 2024-11-05 at 1 07 26 PM" src="https://github.com/user-attachments/assets/fd3e8176-76ae-4690-b700-bb5e91b7a131">
+<img width="647" alt="Screenshot 2024-11-05 at 1 10 28 PM" src="https://github.com/user-attachments/assets/97b6597f-62f8-4b9c-81e2-4f1769b1ec3a">
+
+
 
 * **Deliverable 4.2# - Submit proof that you have both tasks performed successfully.**
+<img width="647" alt="Screenshot 2024-11-05 at 1 13 56 PM" src="https://github.com/user-attachments/assets/b0056414-ce29-4095-82d1-f40df6bd2c5d">
+<img width="647" alt="Screenshot 2024-11-05 at 1 15 45 PM" src="https://github.com/user-attachments/assets/00c2d0a4-6eca-4b07-b8af-5b935c65b061">
+
+
 
 * **Deliverable 4.3# - Submit proof that you have obtained SYSTEM on your Windows system.**
+
+<img width="647" alt="Screenshot 2024-11-05 at 1 17 27 PM" src="https://github.com/user-attachments/assets/bafce7cc-0830-4f8f-8481-b8ed76dc1dc2">
+
 
 * **Deliverable #5.1 - You are required to write a paragraph or two on what you have learned in this lab. Things to include: what went well, what did not, what are the things that could be improved, etc.**
