@@ -32,3 +32,5 @@ Tcp 31337
 
 
 * **Deliverable #5.1 - You are required to write a paragraph or two on what you have learned in this lab. Things to include: what went well, what did not, what are the things that could be improved, etc.**
+
+In this lab I learned how threat actors would move through a system after gaining access. I learned how to generate implants and place them within a system using sessions to gain access and control on a system. I also learned how to use persistence methods to maintain access on these systems. Overall I though the lab went well and was clear in its directions. The only things I struggled with were simple mistakes in the commands I was running but otherwise everything went well. 
